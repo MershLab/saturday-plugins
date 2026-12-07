@@ -5,6 +5,12 @@ description: Author reproducible Blender Python scenes, pre-flight render budget
 
 # Blender 3D Pipeline
 
-1. **Pre-flight render settings before launching headless Blender:** confirm output directory, frame range, resolution, sample count, and active camera.
-2. **Keep scene scripts idempotent:** clear default objects explicitly and parameterize materials, lighting, and camera framing.
-3. **Verify rendered artifacts on disk** (non-empty PNG/MP4/GLB) before marking a render complete.
+## When to Activate
+- Writing or modifying Blender Python (`bpy`) scene generation, shading, animation, or export scripts.
+- Running headless Blender renders (`blender --background --python ...`) or validating `.blend` / `.glb` / `.png` outputs.
+
+## Pre-Flight Render Checklist
+1. **Explicit scene reset:** start procedural scripts with a clean factory/object clear so runs are 100% deterministic.
+2. **Camera & lighting check:** verify `scene.camera` is assigned and pointed at the subject, and at least one light or world HDRI/shader illuminates the scene.
+3. **Budget guardrails:** confirm resolution (`resolution_x`, `resolution_y`), `frame_start`/`frame_end`, engine (`CYCLES` vs `BLENDER_EEVEE_NEXT`), and sample count before rendering so headless runs don't stall for hours.
+4. **Output path & verification:** ensure output directory exists, write explicit absolute paths, and verify the rendered PNG/MP4/GLB exists and is non-empty on disk.

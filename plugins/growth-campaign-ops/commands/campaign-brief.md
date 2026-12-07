@@ -2,6 +2,6 @@
 description: Generate a launch-ready campaign brief with audience, messaging, tracking UTMs, and success metrics.
 ---
 
-Generate a launch-ready campaign brief with audience, messaging, tracking UTMs, and success metrics.
+Create a launch-ready campaign brief for `$ARGUMENTS`.
 
-Follow the `campaign-ops` skill guidelines and report concrete, verified outputs.
+Include: Objective & Primary KPI, Target Audience & Segment, Channel Plan & Messaging Matrix, Ready-to-Use Standardized UTM URLs, Pre-Launch QA Checklist, and Measurement/Rollout Window.

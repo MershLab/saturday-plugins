@@ -1,7 +1,10 @@
 ---
-description: Inspect the active TallyPrime company, list ledgers and recent vouchers, and flag unbalanced or duplicate entries.
+description: Inspect active TallyPrime company, ledgers, and recent vouchers, flagging unbalanced or duplicate entries.
 ---
 
-Inspect the active TallyPrime company, list ledgers and recent vouchers, and flag unbalanced or duplicate entries.
+Reconcile the active TallyPrime company for `$ARGUMENTS` (optional date range or ledger filter).
 
-Follow the `tally-gst` skill guidelines and report concrete, verified outputs.
+## Procedure
+1. Query `company.list` and `ledger.list` to confirm the open company and chart of accounts.
+2. Fetch recent vouchers via `voucher.list` and check for duplicate voucher numbers, suspense balances, or uncategorized entries.
+3. Produce a reconciliation summary table with total debits, total credits, and flagged anomalies.

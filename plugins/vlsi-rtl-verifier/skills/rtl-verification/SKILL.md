@@ -5,6 +5,13 @@ description: Verify Verilog/SystemVerilog RTL modules for synthesis safety, latc
 
 # VLSI & RTL Verification
 
-1. **Check synthesis hygiene:** flag inferred latches, blocking assignments inside sequential `always_ff` blocks, and width mismatches.
-2. **Audit clock and reset domains:** verify synchronizers on every CDC crossing and consistent active-low/active-high reset polarity.
-3. **Run Verilator / Icarus Verilog** when installed, and produce deterministic pass/fail counters from self-checking testbenches.
+## When to Activate
+- Reviewing, linting, or simulating `.v` / `.sv` RTL modules and testbenches.
+- Auditing synthesis readiness, clock-domain crossings (CDC), reset strategy, or FSM reachability.
+
+## Pre-Flight RTL Checklist
+1. **Combinational safety (`always_comb`):** assign default values to every output at the top of the block to prevent inferred latches; use blocking assignments (`=`) only.
+2. **Sequential safety (`always_ff`):** use non-blocking assignments (`<=`) only; never mix reset and non-reset registers awkwardly in one block; verify consistent reset polarity (`rst_n` active-low vs `rst` active-high).
+3. **Bit-width hygiene:** check implicit truncation/extension across arithmetic, concatenation, and port bindings (`WIDTH` warnings in Verilator).
+4. **CDC boundaries:** flag any signal crossing between clock domains without a 2-FF synchronizer (single-bit) or Gray-coded async FIFO / handshake (multi-bit).
+5. **Tooling verification:** when installed, run `verilator --lint-only -Wall <files>` or `iverilog -g2012 -Wall` and self-checking simulation with explicit `PASS` / `FAIL` counters.

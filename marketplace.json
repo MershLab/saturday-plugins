@@ -4,7 +4,7 @@
     "name": "MershLab",
     "url": "https://github.com/MershLab"
   },
-  "description": "Official plugin marketplace for Saturday \u2014 domain skills, slash commands, and vertical toolkits.",
+  "description": "Official plugin marketplace for Saturday \u2014 practitioner-grade domain skills, slash commands, and specialist agents.",
   "plugins": [
     {
       "name": "pcb-hardware-engineer",
@@ -202,7 +202,7 @@
       "source": "./plugins/plugin-starter-template",
       "version": "1.0.0",
       "category": "template",
-      "description": "Official scaffold and reference guide for authoring clean, trust-verified Saturday plugins with skills, commands, and icons.",
+      "description": "Official scaffold and reference guide for authoring clean, trust-verified Saturday plugins with skills, commands, agents, and icons.",
       "keywords": [
         "template",
         "plugin",

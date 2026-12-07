@@ -1,14 +1,28 @@
 ---
 name: pcb-engineering
-description: Design, route, and verify manufacturable 2-layer PCBs with locked fabrication rules and zero-violation DRC.
+description: Design, route, and verify manufacturable 2-layer PCBs with locked fabrication rules, live previews, and zero-violation DRC.
 ---
 
 # PCB Hardware Engineering
 
-Follow these rules whenever designing, modifying, or verifying a PCB:
+## When to Activate
+- Designing a new PCB from requirements or modifying an existing `board.json` / `.kicad_pcb` / schematic.
+- Running DRC, ERC, netlist continuity, or DFM readiness checks.
+- Exporting fabrication packages (RS-274X Gerbers, Excellon drill, BOM CSV, JLCPCB CPL CSV, STEP).
 
-1. **Lock the fabrication profile first** (`jlcpcb_4mil`, `jlcpcb_5mil`, or `oshpark_6mil`). Never loosen clearance, track width, or via annular-ring limits to make DRC pass.
-2. **Verify every schematic net before layout:** check power rails (`VBUS`, `V3V3`, `GND`), decoupling capacitors close to IC power pins, pull-up resistors on open-drain buses (`SDA`, `SCL`), and series current-limiting resistors on LEDs.
-3. **Verify geometry independently:** run native DRC (and `kicad-cli pcb drc --severity-all` when installed) and demand `VIOLATIONS == 0` and `UNCONNECTED == 0`.
-4. **Publish live visual previews** on every edit iteration so placement and routing changes are visible before manufacturing export.
-5. **Only emit manufacturing outputs** (RS-274X Gerbers, Excellon drill, BOM CSV, JLCPCB CPL CSV, and SHA-256 manifest) after a clean DRC pass.
+## Pre-Flight Checklist (Lock Before Routing)
+1. **Lock the fabrication profile** (`jlcpcb_4mil` = 0.10mm trace/space, 0.30/0.20mm via; `jlcpcb_5mil` = 0.127mm trace/space, 0.45/0.25mm via; `oshpark_6mil` = 0.152mm trace/space). Never weaken fab rules to clear DRC.
+2. **Power & decoupling hygiene:** place 100nF–10uF decoupling capacitors within 3mm of every IC/LDO power pin; route `VBUS`, `V3V3`, and `GND` at >= 0.40mm width.
+3. **Interface completeness:** verify pull-up resistors (2.2k–4.7k) on open-drain buses (`SDA`/`SCL`), series current-limiting resistors on LEDs, and CC1/CC2 5.1k pull-downs on USB-C sinks.
+4. **Mechanical clearance:** keep copper >= 0.30mm from `Edge.Cuts` and >= 0.25mm from mounting-hole drills; ensure zero same-side courtyard overlaps.
+
+## Execution & Verification Gate
+1. Synthesize or update the board placement and run 2-layer routing (`F.Cu` + `B.Cu`).
+2. Publish a live visual preview artifact on every iteration so placement and DRC violation markers are inspectable.
+3. Run independent geometric + electrical DRC (and `kicad-cli pcb drc --severity-all --exit-code-violations` when KiCad is installed).
+4. **Fail closed:** emit Gerbers, drill, BOM, CPL, and SHA-256 manifest ONLY when `VIOLATIONS == 0`, `UNCONNECTED == 0`, and `PARITY == 0`.
+
+## Common Traps
+- Relying on autorouter completion alone without independent geometric clearance and Union-Find connectivity verification.
+- Ignoring KiCad CCW vs screen CW footprint rotation conventions when exporting `.kicad_pcb`.
+- Shipping Gerbers with un-verified drill coordinates or missing `Edge.Cuts` outline.

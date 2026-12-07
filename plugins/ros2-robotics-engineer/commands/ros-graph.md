@@ -2,6 +2,6 @@
 description: Summarize ROS 2 nodes, topics, and potential QoS compatibility mismatches.
 ---
 
-Summarize ROS 2 nodes, topics, and potential QoS compatibility mismatches.
+Inspect the ROS 2 graph or workspace at `$ARGUMENTS`.
 
-Follow the `ros2-engineering` skill guidelines and report concrete, verified outputs.
+List active or declared nodes, topics with message types, publishers vs subscribers, and flag any QoS reliability/durability mismatches or dangling remappings.

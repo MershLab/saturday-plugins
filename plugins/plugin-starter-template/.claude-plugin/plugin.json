@@ -1,7 +1,7 @@
 {
   "name": "plugin-starter-template",
   "version": "1.0.0",
-  "description": "Official scaffold and reference guide for authoring clean, trust-verified Saturday plugins with skills, commands, and icons.",
+  "description": "Official scaffold and reference guide for authoring clean, trust-verified Saturday plugins with skills, commands, agents, and icons.",
   "author": {
     "name": "MershLab",
     "url": "https://github.com/MershLab"

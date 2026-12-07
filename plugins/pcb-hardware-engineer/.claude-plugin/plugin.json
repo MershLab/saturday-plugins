@@ -1,0 +1,19 @@
+{
+  "name": "pcb-hardware-engineer",
+  "version": "1.0.0",
+  "description": "End-to-end PCB layout, native 2-layer routing, DRC/ERC verification, Gerber/Excellon export, and JLCPCB BOM/CPL readiness.",
+  "author": {
+    "name": "MershLab",
+    "url": "https://github.com/MershLab"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "pcb",
+    "kicad",
+    "gerber",
+    "drc",
+    "hardware",
+    "electronics",
+    "jlcpcb"
+  ]
+}

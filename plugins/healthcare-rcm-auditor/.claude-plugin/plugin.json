@@ -1,0 +1,19 @@
+{
+  "name": "healthcare-rcm-auditor",
+  "version": "1.0.0",
+  "description": "Medical claim scrubbing, ICD-10/CPT pairing sanity checks, denial-code triage, and clean EDI 837/835 summaries.",
+  "author": {
+    "name": "MershLab",
+    "url": "https://github.com/MershLab"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "healthcare",
+    "rcm",
+    "claims",
+    "edi",
+    "837",
+    "835",
+    "billing"
+  ]
+}

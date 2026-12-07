@@ -1,0 +1,216 @@
+{
+  "name": "saturday-plugins-official",
+  "owner": {
+    "name": "MershLab",
+    "url": "https://github.com/MershLab"
+  },
+  "description": "Official plugin marketplace for Saturday \u2014 domain skills, slash commands, and vertical toolkits.",
+  "plugins": [
+    {
+      "name": "pcb-hardware-engineer",
+      "displayName": "PCB Hardware Engineer",
+      "source": "./plugins/pcb-hardware-engineer",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "description": "End-to-end PCB layout, native 2-layer routing, DRC/ERC verification, Gerber/Excellon export, and JLCPCB BOM/CPL readiness.",
+      "keywords": [
+        "pcb",
+        "kicad",
+        "gerber",
+        "drc",
+        "hardware",
+        "electronics",
+        "jlcpcb"
+      ],
+      "icon": "assets/pcb-hardware-engineer/icon.png"
+    },
+    {
+      "name": "tally-gst-accountant",
+      "displayName": "TallyPrime GST Accountant",
+      "source": "./plugins/tally-gst-accountant",
+      "version": "1.0.0",
+      "category": "finance",
+      "description": "TallyPrime XML ledger indexing, Indian GSTIN/CGST/SGST/IGST pre-flight checks, balanced batch vouchers, and bank statement drafting.",
+      "keywords": [
+        "tally",
+        "tallyprime",
+        "gst",
+        "accounting",
+        "finance",
+        "vouchers",
+        "india"
+      ],
+      "icon": "assets/tally-gst-accountant/icon.png"
+    },
+    {
+      "name": "code-reviewer",
+      "displayName": "Code & Security Reviewer",
+      "source": "./plugins/code-reviewer",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "description": "Defect-first pull request reviews, test falsification checks, fail-closed boundary audits, and OWASP security triage.",
+      "keywords": [
+        "review",
+        "pr",
+        "security",
+        "audit",
+        "testing",
+        "owasp"
+      ],
+      "icon": "assets/code-reviewer/icon.png"
+    },
+    {
+      "name": "git-release-ops",
+      "displayName": "Git Release Ops",
+      "source": "./plugins/git-release-ops",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "description": "Clean branch hygiene, semantic changelog drafting from real git history, tag verification, and pre-release checklists.",
+      "keywords": [
+        "git",
+        "release",
+        "changelog",
+        "semver",
+        "ci"
+      ],
+      "icon": "assets/git-release-ops/icon.png"
+    },
+    {
+      "name": "vlsi-rtl-verifier",
+      "displayName": "VLSI & RTL Verifier",
+      "source": "./plugins/vlsi-rtl-verifier",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "description": "SystemVerilog and Verilog RTL lint, clock-domain crossing checks, reset-polarity audits, and testbench scaffolding.",
+      "keywords": [
+        "vlsi",
+        "rtl",
+        "verilog",
+        "systemverilog",
+        "fpga",
+        "asic",
+        "verilator"
+      ],
+      "icon": "assets/vlsi-rtl-verifier/icon.png"
+    },
+    {
+      "name": "blender-3d-artist",
+      "displayName": "Blender 3D Pipeline",
+      "source": "./plugins/blender-3d-artist",
+      "version": "1.0.0",
+      "category": "utilities",
+      "description": "Headless Blender Python scene scripting, render pre-flight validation, camera/lighting checks, and asset export.",
+      "keywords": [
+        "blender",
+        "3d",
+        "render",
+        "cycles",
+        "gltf",
+        "python"
+      ],
+      "icon": "assets/blender-3d-artist/icon.png"
+    },
+    {
+      "name": "video-post-studio",
+      "displayName": "Video Post Studio",
+      "source": "./plugins/video-post-studio",
+      "version": "1.0.0",
+      "category": "utilities",
+      "description": "FFmpeg/FFprobe video mastering, loudness normalization (-14/-16 LUFS), stream inspection, and delivery transcoding.",
+      "keywords": [
+        "video",
+        "ffmpeg",
+        "ffprobe",
+        "audio",
+        "loudness",
+        "transcode"
+      ],
+      "icon": "assets/video-post-studio/icon.png"
+    },
+    {
+      "name": "contract-redline-counsel",
+      "displayName": "Contract Redline Counsel",
+      "source": "./plugins/contract-redline-counsel",
+      "version": "1.0.0",
+      "category": "legal",
+      "description": "Structured commercial contract review, clause risk matrices, liability/indemnity checks, and clean redline drafting.",
+      "keywords": [
+        "legal",
+        "contract",
+        "nda",
+        "msa",
+        "redline",
+        "compliance"
+      ],
+      "icon": "assets/contract-redline-counsel/icon.png"
+    },
+    {
+      "name": "healthcare-rcm-auditor",
+      "displayName": "Healthcare RCM Auditor",
+      "source": "./plugins/healthcare-rcm-auditor",
+      "version": "1.0.0",
+      "category": "finance",
+      "description": "Medical claim scrubbing, ICD-10/CPT pairing sanity checks, denial-code triage, and clean EDI 837/835 summaries.",
+      "keywords": [
+        "healthcare",
+        "rcm",
+        "claims",
+        "edi",
+        "837",
+        "835",
+        "billing"
+      ],
+      "icon": "assets/healthcare-rcm-auditor/icon.png"
+    },
+    {
+      "name": "growth-campaign-ops",
+      "displayName": "Growth Campaign Ops",
+      "source": "./plugins/growth-campaign-ops",
+      "version": "1.0.0",
+      "category": "productivity",
+      "description": "UTM taxonomy auditing, launch brief checklists, funnel conversion diagnostics, and A/B test sample-size checks.",
+      "keywords": [
+        "marketing",
+        "utm",
+        "analytics",
+        "campaigns",
+        "growth",
+        "ab-test"
+      ],
+      "icon": "assets/growth-campaign-ops/icon.png"
+    },
+    {
+      "name": "ros2-robotics-engineer",
+      "displayName": "ROS 2 Robotics Engineer",
+      "source": "./plugins/ros2-robotics-engineer",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "description": "ROS 2 node/topic graph inspection, QoS compatibility audits, launch file checks, and actuation safety gates.",
+      "keywords": [
+        "ros2",
+        "robotics",
+        "nav2",
+        "urdf",
+        "qos",
+        "autonomy"
+      ],
+      "icon": "assets/ros2-robotics-engineer/icon.png"
+    },
+    {
+      "name": "plugin-starter-template",
+      "displayName": "Plugin Starter Template",
+      "source": "./plugins/plugin-starter-template",
+      "version": "1.0.0",
+      "category": "template",
+      "description": "Official scaffold and reference guide for authoring clean, trust-verified Saturday plugins with skills, commands, and icons.",
+      "keywords": [
+        "template",
+        "plugin",
+        "starter",
+        "sdk",
+        "authoring"
+      ],
+      "icon": "assets/plugin-starter-template/icon.png"
+    }
+  ]
+}

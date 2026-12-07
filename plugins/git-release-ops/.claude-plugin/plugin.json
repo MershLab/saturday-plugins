@@ -1,0 +1,17 @@
+{
+  "name": "git-release-ops",
+  "version": "1.0.0",
+  "description": "Clean branch hygiene, semantic changelog drafting from real git history, tag verification, and pre-release checklists.",
+  "author": {
+    "name": "MershLab",
+    "url": "https://github.com/MershLab"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "git",
+    "release",
+    "changelog",
+    "semver",
+    "ci"
+  ]
+}

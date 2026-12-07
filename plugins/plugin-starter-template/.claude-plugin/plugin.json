@@ -1,0 +1,17 @@
+{
+  "name": "plugin-starter-template",
+  "version": "1.0.0",
+  "description": "Official scaffold and reference guide for authoring clean, trust-verified Saturday plugins with skills, commands, and icons.",
+  "author": {
+    "name": "MershLab",
+    "url": "https://github.com/MershLab"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "template",
+    "plugin",
+    "starter",
+    "sdk",
+    "authoring"
+  ]
+}

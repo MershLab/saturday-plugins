@@ -1,0 +1,19 @@
+{
+  "name": "tally-gst-accountant",
+  "version": "1.0.0",
+  "description": "TallyPrime XML ledger indexing, Indian GSTIN/CGST/SGST/IGST pre-flight checks, balanced batch vouchers, and bank statement drafting.",
+  "author": {
+    "name": "MershLab",
+    "url": "https://github.com/MershLab"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "tally",
+    "tallyprime",
+    "gst",
+    "accounting",
+    "finance",
+    "vouchers",
+    "india"
+  ]
+}

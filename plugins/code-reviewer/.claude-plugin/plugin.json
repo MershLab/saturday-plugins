@@ -1,0 +1,18 @@
+{
+  "name": "code-reviewer",
+  "version": "1.0.0",
+  "description": "Defect-first pull request reviews, test falsification checks, fail-closed boundary audits, and OWASP security triage.",
+  "author": {
+    "name": "MershLab",
+    "url": "https://github.com/MershLab"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "review",
+    "pr",
+    "security",
+    "audit",
+    "testing",
+    "owasp"
+  ]
+}

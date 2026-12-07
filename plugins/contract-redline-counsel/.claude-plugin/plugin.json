@@ -1,0 +1,18 @@
+{
+  "name": "contract-redline-counsel",
+  "version": "1.0.0",
+  "description": "Structured commercial contract review, clause risk matrices, liability/indemnity checks, and clean redline drafting.",
+  "author": {
+    "name": "MershLab",
+    "url": "https://github.com/MershLab"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "legal",
+    "contract",
+    "nda",
+    "msa",
+    "redline",
+    "compliance"
+  ]
+}

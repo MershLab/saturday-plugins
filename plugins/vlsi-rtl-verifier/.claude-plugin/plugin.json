@@ -1,0 +1,19 @@
+{
+  "name": "vlsi-rtl-verifier",
+  "version": "1.0.0",
+  "description": "SystemVerilog and Verilog RTL lint, clock-domain crossing checks, reset-polarity audits, and testbench scaffolding.",
+  "author": {
+    "name": "MershLab",
+    "url": "https://github.com/MershLab"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "vlsi",
+    "rtl",
+    "verilog",
+    "systemverilog",
+    "fpga",
+    "asic",
+    "verilator"
+  ]
+}

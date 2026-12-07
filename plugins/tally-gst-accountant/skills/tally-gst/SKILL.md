@@ -6,7 +6,7 @@ description: Prepare, pre-flight, and reconcile TallyPrime accounting vouchers w
 # TallyPrime & Indian GST Accounting
 
 ## When to Activate
-- Reading companies, ledgers, voucher types, or trial balances from TallyPrime (`http://127.0.0.1:9000`).
+- Reading companies, ledgers, voucher types, or trial balances from TallyPrime (`http://127.0.0.1:9000` on Windows, or `http://<windows-host>:9000` over LAN/VM from macOS and Linux).
 - Drafting, validating, or posting Sales, Purchase, Receipt, Payment, Contra, or Journal vouchers.
 - Auditing GSTINs, CGST/SGST vs IGST splits, or reconciling bank statements into Tally vouchers.
 

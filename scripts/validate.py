@@ -12,12 +12,13 @@ PNG_SIG = b"\x89PNG\r\n\x1a\n"
 
 
 def _has_frontmatter(text: str, required_keys: tuple[str, ...]) -> list[str]:
-    if not text.startswith("---\n"):
+    norm = text.replace("\r\n", "\n")
+    if not norm.startswith("---\n"):
         return ["missing YAML frontmatter"]
-    end = text.find("\n---\n", 4)
+    end = norm.find("\n---\n", 4)
     if end == -1:
         return ["unterminated YAML frontmatter"]
-    header = text[4:end]
+    header = norm[4:end]
     missing = [k for k in required_keys if f"{k}:" not in header]
     return [f"missing frontmatter key '{k}'" for k in missing]
 
@@ -43,7 +44,10 @@ def main() -> int:
             continue
         seen.add(name)
 
-        src = (ROOT / entry.get("source", "")).resolve()
+        raw_src = str(entry.get("source", ""))
+        if "\\" in raw_src:
+            errors.append(f"{name}: source path must use POSIX forward slashes: {raw_src!r}")
+        src = (ROOT / raw_src).resolve()
         if not src.is_dir() or ROOT not in src.parents:
             errors.append(f"{name}: invalid source dir {entry.get('source')}")
             continue
@@ -95,6 +99,8 @@ def main() -> int:
         icon = entry.get("icon", "")
         if not icon:
             errors.append(f"{name}: missing icon field")
+        elif "\\" in str(icon):
+            errors.append(f"{name}: icon path must use POSIX forward slashes: {icon!r}")
         else:
             ip = (ROOT / icon).resolve()
             if not ip.is_file() or ROOT not in ip.parents:
